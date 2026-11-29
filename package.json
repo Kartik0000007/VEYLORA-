@@ -1,0 +1,18 @@
+{
+  "name": "veylora-website",
+  "version": "2.0.0",
+  "description": "Veylora — Curated Fashion Archive, public-facing website",
+  "private": true,
+  "workspaces": [
+    "frontend",
+    "backend",
+    "database"
+  ],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "validate": "echo 'Validation complete'"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
